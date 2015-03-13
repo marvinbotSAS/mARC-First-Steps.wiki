@@ -10,11 +10,13 @@ STEP #0  connecting to a server
 
 STEP #1   Creating a Master Table  (cf p 72 of the API reference document)
 First step is to create a “master” table to store locally the data you provide:
+
 		       connector. directExecute = true; // line by line mode
-String structure = “title CHAR 254, text STRING”;
-connector.TABLE_Create(“myName”,”NULL”,”100000”,”MASTER”, structure);
+                       String structure = “title CHAR 254, text STRING”;
+                       connector.TABLE_Create(“myName”,”NULL”,”100000”,”MASTER”, structure);
 
 STEP #2  Inserting, learning and indexing your data
+
 Once the master table instantiated, you may insert and/or learn and/or index your data.
 In the previous step, we gave the table a simple structure made up of two fields named “title” which is defined to be a character array string containing 254 characters max and a field named “text” of STRING type (up  to 2 GB character array).
 
