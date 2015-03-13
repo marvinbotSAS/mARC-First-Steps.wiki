@@ -1,4 +1,4 @@
-Welcome to the mARC-First-Steps wiki!
+Welcome to the mARC basic Steps wiki!
 
 
 STEP #0  connecting to a server
