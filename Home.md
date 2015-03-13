@@ -3,10 +3,12 @@ Welcome to the mARC basic Steps wiki!
 
 STEP #0  connecting to a server
 
-                         Connector connector = new Connector();
-                         connector.setIp("127.0.0.1");
-                         connector.setPort("1254");
-                         connector.connect();
+```java
+Connector connector = new Connector();
+connector.setIp("127.0.0.1");
+connector.setPort("1254");
+connector.connect();
+```
 
 STEP #1   Creating a Master Table  (cf p 72 of the API reference document)
 First step is to create a “master” table to store locally the data you provide:
